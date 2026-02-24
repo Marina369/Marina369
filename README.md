@@ -1,16 +1,24 @@
-## Hi there 👋
+# Привет! 👋 Я Маришка
 
-<!--
-**Marina369/Marina369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я начинающий разработчик с горящими глазами (специальность: «Программная инженерия и интеллектуальные системы», бакалавриат, 3 курс). Очень хочу развиваться в IT, создавать что-то полезное и интересное. Сейчас активно ищу место для прохождения практики, где смогу применить свои знания и вырасти как специалист.
 
-Here are some ideas to get you started:
+### 🚀 Профессиональные навыки
+- ✅ **Знание языков:** Python, C, C++, C#, PHP, Ruby.
+- ✅ **Веб-верстка:** HTML, CSS, создание сайтов «с нуля»
+- ✅ **Разработка ПО:** Десктопные приложения с GUI на C++/C#, игры на Python и C#
+- ✅ **Базы данных:** Знание систем управления базами данных (СУБД), написание SQL-запросов.
+- ✅ **Дополнительно:** Основы работы с API, проходила обучение в Яндекс.Лицее
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+---
+## 🔥 Сейчас в фокусе
+*   Учусь применять все эти навыки в реальных проектах
+*   Ищу команду, у которой можно многому научиться
+*   Готова брать задачи и решать их!
+
+## 📬 Как со мной связаться
+*   📧 Почта: so2onova.m@yandex.ru
+*   📱 Телефон: 89115647989
+* [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Marishka369)
+* [![Vkontakte](https://img.shields.io/badge/Vkontakte-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/marishka_369)
